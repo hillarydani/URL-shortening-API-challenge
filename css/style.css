@@ -1,0 +1,63 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  color: hsl(260, 8%, 14%);
+}
+
+/* Custom Primary Color */
+.btn-primary-custom {
+  background: hsl(180, 66%, 49%);
+  color: white;
+  border: none;
+}
+
+.btn-primary-custom:hover {
+  background: hsl(180, 66%, 60%);
+  color: white;
+}
+
+.login-link {
+  color: hsl(257, 7%, 63%);
+}
+
+/* Shorten Section */
+.shorten-section {
+  background: hsl(257, 27%, 26%);
+  border-radius: 10px;
+}
+
+/* Statistics */
+.statistics {
+  background: hsl(0, 0%, 95%);
+}
+
+.stats-card {
+  border: none;
+  border-radius: 10px;
+  position: relative;
+}
+
+.icon-wrapper {
+  background: hsl(257, 27%, 26%);
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: -50px;
+}
+
+/* Boost */
+.boost {
+  background: hsl(257, 27%, 26%);
+}
+
+/* Footer */
+.footer {
+  background: hsl(260, 8%, 14%);
+}
+
+.footer p {
+  color: hsl(257, 7%, 63%);
+  margin-bottom: 8px;
+}
